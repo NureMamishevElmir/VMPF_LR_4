@@ -1,6 +1,11 @@
 # Згенерована база даних
 hotel.db
 
-# Python
-__pycache__/
-*.pyc
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+.kotlin/
