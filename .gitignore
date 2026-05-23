@@ -1,0 +1,6 @@
+# Згенерована база даних
+hotel.db
+
+# Python
+__pycache__/
+*.pyc
